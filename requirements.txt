@@ -13,7 +13,7 @@ jupyterlab-fasta>=3.3.0,<4
 jupyterlab-night
 
 # Python: ipywidget library for Jupyter notebooks (optional)
-ipywidgets>=8.1.3,<9
+ipywidgets==8.1.7
 # Python: ipyevents library for Jupyter notebooks (optional)
 ipyevents>=2.0.1
 # Python: interative Matplotlib library for Jupyter notebooks (optional)
@@ -22,6 +22,8 @@ ipympl>=0.8.2
 ipycanvas>=0.9.1
 
 # For Mono Lake Model
+nbconvert==7.16.6
+nbformat==5.10.4
 numpy
 pandas
 matplotlib
