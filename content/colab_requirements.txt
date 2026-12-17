@@ -1,0 +1,12 @@
+# Pinned dependencies for Google Colab deployment
+# These versions are compatible with Colab's pre-installed packages
+# Note: ipywidgets is intentionally omitted — Colab's pre-installed version
+# is required for widget rendering compatibility
+numpy<2.1
+pandas==2.2.2
+matplotlib==3.10.5
+seaborn==0.13.2
+xarray==2025.8.0
+scipy
+gdown==5.2.0
+distinctipy==1.3.4
