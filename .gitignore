@@ -1,0 +1,39 @@
+# Virtual environments
+venv_mlm/
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Extracted data (regenerated from data.tar)
+For_Running_Model/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Local/scratch files
+BUSINESS_JUSTIFICATION.md
+BUSINESS_JUSTIFICATION.pdf
+DOCKER_CE_WSL2_SETUP.pdf
+cell_dump.txt
+export_criteria_outputs.xlsx
+export_criteria_outputs2.xlsx
+fix_format.py
+orig_cells.txt
+test.xlsx
+test_interact.ipynb
+test_plot.ipynb
